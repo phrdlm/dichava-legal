@@ -8,7 +8,7 @@ Esta política explica quais dados o bot Dichava guarda e para quê. Ao usar o b
 
 - **IDs do Discord:** o seu, o do servidor e o do canal onde foi comprado o último ticket do bolão.
 - **Seu nome de usuário do Discord**, atualizado quando você usa um comando.
-- **Dados do jogo:** saldo de brisas, histórico de movimentações (valor, motivo e horário), apostas, tickets do bolão, gamepasses, sequência de colheitas e tempos de espera.
+- **Dados do jogo:** saldo de Brisas, histórico de movimentações (valor, motivo e horário), apostas, tickets do bolão, gamepasses, sequência de colheitas e tempos de espera.
 - **Sua escolha no `/avisos`**, ligado ou desligado.
 
 ## O que não guardamos
@@ -23,7 +23,7 @@ O bot não lê nem guarda o conteúdo das suas mensagens, e não pede e-mail, se
 
 ## Com quem compartilhamos
 
-Não vendemos nem alugamos dados. Eles ficam na Square Cloud, onde o bot está hospedado, e as mensagens passam pelo Discord. Administradores do servidor podem ver o saldo e as últimas movimentações dos membros naquele servidor.
+Não vendemos nem alugamos dados. Eles ficam na Square Cloud, onde o bot está hospedado, e as mensagens passam pelo Discord. Seu saldo é um só em todos os servidores, e qualquer pessoa em um servidor com o bot pode vê-lo com `/bolso`. Administradores de um servidor também podem ver suas últimas movimentações, mas só as feitas naquele servidor.
 
 ## Por quanto tempo
 
