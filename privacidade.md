@@ -1,6 +1,6 @@
 # Política de Privacidade do Dichava
 
-Última atualização: 17 de dezembro de 2026
+Última atualização: 18 de dezembro de 2026
 
 Esta política explica quais dados o bot Dichava guarda e para quê. Ao usar o bot, você concorda com ela.
 
@@ -9,6 +9,8 @@ Esta política explica quais dados o bot Dichava guarda e para quê. Ao usar o b
 - **IDs do Discord:** o seu, o do servidor e o do canal onde foi comprado o último ticket do bolão.
 - **Seu nome de usuário do Discord**, atualizado quando você usa um comando.
 - **Dados do jogo:** Brisas no bolso, no banco e na caixinha, empréstimos e garantias, score, atividades do dia que contam para o score, prisão, histórico de movimentações (valor, motivo e horário), apostas, tickets do bolão, gamepasses, sequência de colheitas e tempos de espera.
+- **Seu perfil:** o texto do "Sobre mim", os selos e os temas comprados.
+- **Bloqueio de conta**, se o responsável pelo bot bloquear a sua.
 - **Sua escolha no `/avisos`**, ligado ou desligado.
 
 ## O que não guardamos
@@ -23,7 +25,7 @@ O bot não lê nem guarda o conteúdo das suas mensagens, e não pede e-mail, se
 
 ## Com quem compartilhamos
 
-Não vendemos nem alugamos dados. Eles ficam na Square Cloud, onde o bot está hospedado, e as mensagens passam pelo Discord. Seu saldo é um só em todos os servidores. Qualquer pessoa em um servidor com o bot pode ver, com `/bolso`, seu saldo, se você está na prisão o seu lucro na temporada e o total que você ganhou e perdeu em apostas. Seu score e sua dívida só aparecem para você. O responsável pelo bot também pode ver seu saldo e suas últimas movimentações.
+Não vendemos nem alugamos dados. Eles ficam na Square Cloud, onde o bot está hospedado, e as mensagens passam pelo Discord. Seu saldo é um só em todos os servidores. Qualquer pessoa em um servidor com o bot pode ver, com `/bolso`, seu saldo, se você está na prisão, o seu lucro na temporada e o total que você ganhou e perdeu em apostas. Com `/perfil`, pode ver seu saldo, score, sequência de colheitas, posição no rank, selos, tema e o "Sobre mim". As respostas de `/banco` e `/loja` aparecem para todos no canal: quem estiver nele vê seu saldo, score e dívida quando você usa esses comandos. O responsável pelo bot também pode ver seu saldo e suas últimas movimentações.
 
 ## Por quanto tempo
 
