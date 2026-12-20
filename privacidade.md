@@ -9,7 +9,7 @@ Esta política explica quais dados o bot Dichava e a Atividade dele (o jogo que 
 - **IDs do Discord:** o seu, o do servidor e o do canal onde foi comprado o último ticket do bolão.
 - **Seu nome de usuário do Discord**, atualizado quando você usa um comando.
 - **Dados do jogo:** Brisas no bolso, no banco e na caixinha, empréstimos e garantias, score, atividades do dia que contam para o score, prisão, histórico de movimentações (valor, motivo e horário), apostas, tickets do bolão, gamepasses, sequência de colheitas e tempos de espera.
-- **Seu perfil:** o texto do "Sobre mim", os selos, os temas comprados, seu código de apoiador e o código que você usa.
+- **Seu perfil:** o texto do "Sobre mim", o seu nível, os selos, os temas comprados, seu código de apoiador e o código que você usa.
 - **Bloqueio de conta**, se o responsável pelo bot bloquear a sua.
 - **Sua escolha no `/avisos`**, ligado ou desligado.
 
@@ -30,7 +30,7 @@ O bot não lê nem guarda o conteúdo das suas mensagens, e não pede e-mail, se
 
 ## Com quem compartilhamos
 
-Não vendemos nem alugamos dados. Eles ficam na Square Cloud, onde o bot está hospedado, e as mensagens passam pelo Discord. Seu saldo é um só em todos os servidores. Qualquer pessoa em um servidor com o bot pode ver, com `/bolso`, seu saldo, se você está na prisão, o seu lucro na temporada e o total que você ganhou e perdeu em apostas. Com `/perfil`, pode ver seu saldo, score, sequência de colheitas, posição no rank, selos, tema e o "Sobre mim". As respostas de `/banco` e `/loja` aparecem para todos no canal: quem estiver nele vê seu saldo, score e dívida quando você usa esses comandos. Na Atividade, quem está no mesmo servidor encontra seu nome para mandar Pix, roubar ou desafiar. O responsável pelo bot também pode ver seu saldo e suas últimas movimentações.
+Não vendemos nem alugamos dados. Eles ficam na Square Cloud, onde o bot está hospedado, e as mensagens passam pelo Discord. Seu saldo é um só em todos os servidores. Qualquer pessoa em um servidor com o bot pode ver, com `/bolso`, seu saldo, se você está na prisão, o seu lucro na temporada e o total que você ganhou e perdeu em apostas. Com `/perfil`, pode ver seu saldo, nível, score, sequência de colheitas, posição no rank, selos, tema e o "Sobre mim". As respostas de `/banco` e `/loja` aparecem para todos no canal: quem estiver nele vê seu saldo, score e dívida quando você usa esses comandos. Na Atividade, quem está no mesmo servidor encontra seu nome para mandar Pix, roubar ou desafiar. O responsável pelo bot também pode ver seu saldo e suas últimas movimentações.
 
 ## Cópias de segurança
 
