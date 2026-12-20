@@ -1,6 +1,6 @@
 # Política de Privacidade do Dichava
 
-Última atualização: 19 de dezembro de 2026
+Última atualização: 20 de dezembro de 2026
 
 Esta política explica quais dados o bot Dichava e a Atividade dele (o jogo que abre dentro do Discord) guardam e para quê. Ao usar o bot ou a Atividade, você concorda com ela.
 
