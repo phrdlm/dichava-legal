@@ -2,7 +2,7 @@
 
 Última atualização: 19 de dezembro de 2026
 
-Esta política explica quais dados o bot Dichava guarda e para quê. Ao usar o bot, você concorda com ela.
+Esta política explica quais dados o bot Dichava e a Atividade dele (o jogo que abre dentro do Discord) guardam e para quê. Ao usar o bot ou a Atividade, você concorda com ela.
 
 ## O que guardamos
 
@@ -13,6 +13,8 @@ Esta política explica quais dados o bot Dichava guarda e para quê. Ao usar o b
 - **Bloqueio de conta**, se o responsável pelo bot bloquear a sua.
 - **Sua escolha no `/avisos`**, ligado ou desligado.
 
+Quando você abre a **Atividade**, o Discord pede sua autorização e nos informa seu ID, seu nome e sua foto de perfil. Usamos isso só para saber quem está jogando. A foto, a autorização e o registro de que você está com a Atividade aberta ficam só na memória, enquanto ela é usada, e não vão para o banco de dados.
+
 ## O que não guardamos
 
 O bot não lê nem guarda o conteúdo das suas mensagens, e não pede e-mail, senha, telefone ou dados de pagamento.
@@ -21,11 +23,12 @@ O bot não lê nem guarda o conteúdo das suas mensagens, e não pede e-mail, se
 
 - Para fazer os comandos funcionarem e impedir trapaças.
 - Para montar os ranks. O **rank global** mostra seu nome de usuário e quanto você ganhou a pessoas de outros servidores que usam o bot.
+- Para mostrar os jogos em grupo da Atividade. No **Crash** e nas mesas de **Blackjack**, quem está jogando, inclusive de outros servidores, vê seu nome, sua foto, sua aposta e seu resultado. No menu, pessoas do mesmo servidor podem ver seu último ganho.
 - Para mandar avisos na DM, só se você ligar o `/avisos`.
 
 ## Com quem compartilhamos
 
-Não vendemos nem alugamos dados. Eles ficam na Square Cloud, onde o bot está hospedado, e as mensagens passam pelo Discord. Seu saldo é um só em todos os servidores. Qualquer pessoa em um servidor com o bot pode ver, com `/bolso`, seu saldo, se você está na prisão, o seu lucro na temporada e o total que você ganhou e perdeu em apostas. Com `/perfil`, pode ver seu saldo, score, sequência de colheitas, posição no rank, selos, tema e o "Sobre mim". As respostas de `/banco` e `/loja` aparecem para todos no canal: quem estiver nele vê seu saldo, score e dívida quando você usa esses comandos. O responsável pelo bot também pode ver seu saldo e suas últimas movimentações.
+Não vendemos nem alugamos dados. Eles ficam na Square Cloud, onde o bot está hospedado, e as mensagens passam pelo Discord. Seu saldo é um só em todos os servidores. Qualquer pessoa em um servidor com o bot pode ver, com `/bolso`, seu saldo, se você está na prisão, o seu lucro na temporada e o total que você ganhou e perdeu em apostas. Com `/perfil`, pode ver seu saldo, score, sequência de colheitas, posição no rank, selos, tema e o "Sobre mim". As respostas de `/banco` e `/loja` aparecem para todos no canal: quem estiver nele vê seu saldo, score e dívida quando você usa esses comandos. Na Atividade, quem está no mesmo servidor encontra seu nome para mandar Pix, roubar ou desafiar. O responsável pelo bot também pode ver seu saldo e suas últimas movimentações.
 
 ## Cópias de segurança
 
